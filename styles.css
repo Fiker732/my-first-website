@@ -1,0 +1,20 @@
+body{
+    background-color: whitesmoke;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+}
+p{
+    font-size: medium;
+    color: rgb(11, 129, 51);
+    margin: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img{
+    background-color: blueviolet;
+    margin: 10px;
+    padding: 30px;
+}
+a{
+ color: navy;
+}
